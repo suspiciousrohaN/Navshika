@@ -1,1 +1,1 @@
-
+import LegacyNavshika from '@/components/LegacyNavshika'; export default function Home(){return <LegacyNavshika/>}
